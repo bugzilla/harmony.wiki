@@ -2,4 +2,5 @@ This wiki's primary purpose is to coordinate the efforts of those people helping
 
 The overall goal is that this repo (bugzilla/harmony) is "Bugzilla 6".
 
-[Guiding Principals](Guiding Principals)
+* [Guiding Principals](Guiding-Principals)
+* [Current Tasks](Current-Tasks)
