@@ -1,0 +1,1 @@
+* [Report Bug](https://bugzilla.mozilla.org/enter_bug.cgi?product=Bugzilla&format=__default__)
