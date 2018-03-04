@@ -1,10 +1,8 @@
-# Bugzilla Harmony Project
-
 This wiki's primary purpose is to coordinate the efforts of those people helping with the goal of taking the code that powers https://bugzilla.mozilla.org and make it usable by other people.
 
 The overall goal is that this repo (bugzilla/harmony) is "Bugzilla 6".
 
-## Guiding Principals
+# Guiding Principals
 
 1. We want to to be compatible in the following ways:
     1. Upgrading from databases going back until 4.2 (at least) should be supported (and tested).
@@ -27,7 +25,7 @@ The overall goal is that this repo (bugzilla/harmony) is "Bugzilla 6".
        We also don't care for the "Real Names" portion of the C4.
     2. Key points of C4 are that correct patches should be accepted in a reasonable amount of time (1-3 days), APIs shall not change behavior (per "Evolution of Public Contracts").
 
-## Current Tasks
+# Current Tasks
 
 1. PSGI Support
 2. Break apart checksetup.pl
