@@ -2,6 +2,6 @@ This wiki's primary purpose is to coordinate the efforts of those people helping
 
 * [Guiding Principals](Guiding-Principals)
 * Current Initiatives
-    * [Bugzilla UX](Bugzilla-UX)
+    * [Bugzilla 6 UX Roadmap](Bugzilla-UX)
     * [PSGI](PSGI-Support)
     * [Mojolicious](Mojolicious)
