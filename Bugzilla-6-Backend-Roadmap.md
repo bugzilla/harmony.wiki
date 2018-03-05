@@ -21,7 +21,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] [use Sereal for the database schema](https://github.com/mozilla-bteam/bmo/pull/321)
 
 ## Installation
-- [ ] Checksetup is replaced with separate database migration scripts, etc
+- [ ] [It should be possible to install and update bugzilla without checksetup.pl](https://bugzilla.mozilla.org/show_bug.cgi?id=1442999)
 - [ ] Easy to install for ubuntu, fedora, and archlinux users
 
 ## Upgrades
