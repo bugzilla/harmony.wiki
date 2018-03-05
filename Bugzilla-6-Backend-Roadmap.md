@@ -6,6 +6,8 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [x] Provides an (so far undocumented) Bugzilla::Extension hook for adding to the plack builder env. This is used by the bzapi extension for instance.
 - [x] init_page() is called within a CGI context.
 - [x] CGI::Compile is loaded early to prevent spontaneous exits
+- [ ] explicitly prohibit running as a CGI
+- [ ] Have Bugzilla::CGI actually be a Plack::Request object in disguise?
 - [ ] Merge into BMO (ensure it does not cause regressions for mod_perl consumers)
 - [ ] Verify (somehow) that all paths handled by apache are handled by PSGI
 
