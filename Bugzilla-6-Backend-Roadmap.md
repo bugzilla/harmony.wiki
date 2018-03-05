@@ -9,6 +9,10 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] Merge into BMO (ensure it does not cause regressions for mod_perl consumers)
 - [ ] Verify (somehow) that all paths handled by apache are handled by PSGI
 
+## Supporting UX
+- [ ] Support Markdown comments (using CommonMark, or CommonMarkGFM (dylan's github flavored fork)
+- [ ] New APIs -- possibly using Mojolicious makes this easier for UX work?
+
 ## Performance
 - [x] Preload all templates into memory
 - [x] (mod_perl only) don't stat .htaccess files
