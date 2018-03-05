@@ -1,6 +1,6 @@
 What can we do before the release of Bugzilla 6.0 in (August) 2018?
 
-## PSGI Support
+## [PSGI Support](https://bugzilla.mozilla.org/show_bug.cgi?id=1439266)
 
 - [x] Re-create the PSGI support that was added by LpSolit to the bugzilla master branch.
 - [x] Provides an (so far undocumented) Bugzilla::Extension hook for adding to the plack builder env. This is used by the bzapi extension for instance.
