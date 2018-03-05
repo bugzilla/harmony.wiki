@@ -16,7 +16,7 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 ## Performance
 - [x] Preload all templates into memory
 - [x] (mod_perl only) don't stat .htaccess files
-- [x] Replace Bugzilla::Object `id()` and `name()` accessors with Class::XSAccessor [Bug 1273381](https://bugzilla.mozilla.org/show_bug.cgi?id=1273381)
+- [x] [Replace Bugzilla::Object `id()` and `name()` accessors with Class::XSAccessor](https://bugzilla.mozilla.org/show_bug.cgi?id=1273381)
 - [ ] [Use HTML::Escape](https://github.com/mozilla-bteam/bmo/pull/322)
 - [ ] [use Sereal for the database schema](https://github.com/mozilla-bteam/bmo/pull/321)
 
