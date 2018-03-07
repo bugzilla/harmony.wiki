@@ -26,7 +26,8 @@ What can we do before the release of Bugzilla 6.0 in (August) 2018?
 - [ ] [It should be possible to install and update bugzilla without checksetup.pl](https://bugzilla.mozilla.org/show_bug.cgi?id=1442999)
 - [ ] Easy to install for ubuntu, fedora, and archlinux users
 
-## Upgrades
+## Upgrading from previous versions should be tested
 - [ ] [Upgrading from 4.2](https://bugzilla.mozilla.org/show_bug.cgi?id=1427884)
-- [ ] Upgrading from 5.0 works
-- [ ] Upgrading from 5.1 (e.g. master on bugzilla/bugzilla repo) works
+- [ ] Upgrading from 4.4
+- [ ] Upgrading from 5.0
+- [ ] Upgrading from 5.1
